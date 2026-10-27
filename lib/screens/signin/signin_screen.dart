@@ -1,9 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:grocery_app/screens/signin/phone_number_screen.dart';
 import 'package:grocery_app/widgets/onboarding_screen/sub_title_text.dart';
-import 'package:grocery_app/widgets/onboarding_screen/title_text.dart';
 import 'package:grocery_app/widgets/signin/facebook_button.dart';
 import 'package:grocery_app/widgets/signin/google_button.dart';
 import 'package:grocery_app/widgets/signin/phone_text_field.dart';
+import 'package:grocery_app/widgets/title_text.dart';
 
 class SigninScreen extends StatelessWidget {
   const SigninScreen({super.key});
@@ -11,34 +12,62 @@ class SigninScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Padding(
-        padding: const EdgeInsets.all(8),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Image.asset("assets/food.png"),
-            Expanded(flex: 50, child: SizedBox()),
-            TitleText(text: "Get your groceries with nectar"),
-            Expanded(flex: 30, child: SizedBox()),
-            PhoneTextField(),
-            Expanded(flex: 40, child: SizedBox()),
+      body: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Image.asset(
+            "assets/food.png",
+            width: double.infinity,
+            fit: BoxFit.cover,
+          ),
 
-            // TextField
-            Center(
-              child: SubTitleText(
-                text: "Or connect with social media",
-                color: Color(0xFF828282),
+          Expanded(
+            child: Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 24),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  const Expanded(flex: 50, child: SizedBox()),
+                  TitleText(
+                    text: "Get your groceries with nectar",
+                    textAlign: TextAlign.left,
+                  ),
+                  const Expanded(flex: 30, child: SizedBox()),
+                  Hero(
+                    tag: "phone",
+                    child: Material(
+                      color: Colors.transparent,
+                      child: InkWell(
+                        onTap: () {
+                          Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (_) => const PhoneNumberScreen(),
+                            ),
+                          );
+                        },
+                        borderRadius: BorderRadius.circular(12),
+                        child: const PhoneTextField(interactive: false),
+                      ),
+                    ),
+                  ),
+                  const Expanded(flex: 40, child: SizedBox()),
+                  Center(
+                    child: SubTitleText(
+                      text: "Or connect with social media",
+                      color: const Color(0xFF828282),
+                    ),
+                  ),
+                  const Expanded(flex: 38, child: SizedBox()),
+                  GoogleButton(),
+                  const Expanded(flex: 20, child: SizedBox()),
+                  FacebookButton(),
+                  const Expanded(flex: 70, child: SizedBox()),
+                ],
               ),
             ),
-            Expanded(flex: 38, child: SizedBox()),
-
-            GoogleButton(),
-            Expanded(flex: 20, child: SizedBox()),
-
-            FacebookButton(),
-            Expanded(flex: 70, child: SizedBox()),
-          ],
-        ),
+          ),
+        ],
       ),
     );
   }

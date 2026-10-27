@@ -2,8 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:grocery_app/screens/signin/signin_screen.dart';
 import 'package:grocery_app/widgets/app_logo.dart';
 import 'package:grocery_app/widgets/main_button.dart';
+import 'package:grocery_app/widgets/onboarding_screen/onboarding_title_text.dart';
 import 'package:grocery_app/widgets/onboarding_screen/sub_title_text.dart';
-import 'package:grocery_app/widgets/onboarding_screen/title_text.dart';
 
 class OnboardingScreen extends StatelessWidget {
   const OnboardingScreen({super.key});
@@ -27,7 +27,7 @@ class OnboardingScreen extends StatelessWidget {
                         Expanded(flex: 31, child: SizedBox()),
                         AppLogo(),
                         Expanded(flex: 35, child: SizedBox()),
-                        TitleText(
+                        OnboardingTitleText(
                           text: "Welcome to our store",
                           color: Colors.white,
                           fontSize: 48,
