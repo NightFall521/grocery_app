@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:grocery_app/screens/signin/signin_screen.dart';
 import 'package:grocery_app/widgets/app_logo.dart';
 import 'package:grocery_app/widgets/main_button.dart';
 import 'package:grocery_app/widgets/onboarding_screen/sub_title_text.dart';
@@ -26,13 +27,26 @@ class OnboardingScreen extends StatelessWidget {
                         Expanded(flex: 31, child: SizedBox()),
                         AppLogo(),
                         Expanded(flex: 35, child: SizedBox()),
-                        TitleText(text: "Welcome to our store"),
+                        TitleText(
+                          text: "Welcome to our store",
+                          color: Colors.white,
+                          fontSize: 48,
+                        ),
                         SubTitleText(
                           text: "Get your groceries in as fast as one hour",
+                          color: Colors.white70,
                         ),
                         Expanded(flex: 40, child: SizedBox()),
 
-                        MainButton(text: "Get Started"),
+                        MainButton(
+                          text: "Get Started",
+                          onPressed: () =>
+                              Navigator.of(context).pushReplacement(
+                                MaterialPageRoute(
+                                  builder: (context) => SigninScreen(),
+                                ),
+                              ),
+                        ),
                         Expanded(flex: 90, child: SizedBox()),
                       ],
                     ),
