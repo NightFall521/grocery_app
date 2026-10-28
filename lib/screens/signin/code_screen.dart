@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:grocery_app/screens/signin/select_location_screen.dart';
 import 'package:grocery_app/widgets/kyboard/keyboard_widget.dart';
 import 'package:grocery_app/widgets/my_back_button.dart';
 import 'package:grocery_app/widgets/onboarding_screen/sub_title_text.dart';
@@ -37,7 +38,9 @@ class CodeScreen extends StatelessWidget {
                     alignment: AlignmentGeometry.centerRight,
                     child: ProceedButton(
                       onTap: () => Navigator.of(context).push(
-                        MaterialPageRoute(builder: (context) => CodeScreen()),
+                        MaterialPageRoute(
+                          builder: (context) => SelectLocationScreen(),
+                        ),
                       ),
                     ),
                   ),
