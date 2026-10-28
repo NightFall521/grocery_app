@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:grocery_app/consts.dart';
 import 'package:grocery_app/screens/onboarding_screen.dart';
 
 void main() {
@@ -11,7 +12,13 @@ class MainApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      theme: ThemeData(fontFamily: 'Gilroy'),
+      theme: ThemeData(
+        fontFamily: 'Gilroy',
+        primaryColor: PRIMARY_COLOR,
+        textButtonTheme: TextButtonThemeData(
+          style: TextButton.styleFrom(foregroundColor: PRIMARY_COLOR),
+        ),
+      ),
       debugShowCheckedModeBanner: false,
       home: OnboardingScreen(),
     );

@@ -4,7 +4,7 @@ class SubTitleText extends StatelessWidget {
   const SubTitleText({
     super.key,
     required this.text,
-    this.color = Colors.black,
+    this.color = const Color(0xFF828282),
     this.textAlign = TextAlign.left,
   });
 
@@ -14,16 +14,10 @@ class SubTitleText extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      child: Text(
-        text,
-        textAlign: textAlign,
-        style: TextStyle(
-          color: color,
-          fontSize: 16,
-          fontWeight: FontWeight.w600,
-        ),
-      ),
+    return Text(
+      text,
+      textAlign: textAlign,
+      style: TextStyle(color: color, fontSize: 16, fontWeight: FontWeight.w600),
     );
   }
 }

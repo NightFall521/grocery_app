@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
+import 'package:grocery_app/screens/login/signup_screen.dart';
 import 'package:grocery_app/widgets/main_button.dart';
 import 'package:grocery_app/widgets/onboarding_screen/sub_title_text.dart';
 import 'package:grocery_app/widgets/title_text.dart';
@@ -29,11 +30,26 @@ class LoginScreen extends StatelessWidget {
 
               SubTitleText(text: "Email"),
 
-              TextField(),
+              TextField(
+                keyboardType: TextInputType.emailAddress,
+                decoration: InputDecoration(
+                  hintText: "Email",
+                  contentPadding: EdgeInsets.only(top: 16),
+                ),
+                style: TextStyle(fontWeight: FontWeight.w500),
+              ),
               Expanded(flex: 30, child: SizedBox()),
 
               SubTitleText(text: "Password"),
-              TextField(),
+              TextField(
+                obscureText: true,
+                decoration: InputDecoration(
+                  hintText: "Password",
+                  contentPadding: EdgeInsets.only(top: 16),
+                  suffixIcon: Icon(Icons.visibility_off),
+                ),
+                style: TextStyle(fontWeight: FontWeight.w500),
+              ),
               Expanded(flex: 20, child: SizedBox()),
 
               Align(alignment: AlignmentGeometry.centerRight),
@@ -47,7 +63,12 @@ class LoginScreen extends StatelessWidget {
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     SubTitleText(text: "Don't have an account? "),
-                    TextButton(onPressed: () {}, child: Text("Signup")),
+                    TextButton(
+                      onPressed: () => Navigator.of(context).pushReplacement(
+                        MaterialPageRoute(builder: (context) => SignUpScreen()),
+                      ),
+                      child: Text("Signup"),
+                    ),
                   ],
                 ),
               ),

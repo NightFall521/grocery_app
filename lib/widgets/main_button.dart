@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:grocery_app/consts.dart';
 
 class MainButton extends StatelessWidget {
   const MainButton({super.key, required this.text, required this.onPressed});
@@ -11,7 +12,7 @@ class MainButton extends StatelessWidget {
     return ElevatedButton(
       onPressed: onPressed,
       style: ElevatedButton.styleFrom(
-        backgroundColor: Color(0xFF53B175),
+        backgroundColor: PRIMARY_COLOR,
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadiusGeometry.circular(19),
         ),

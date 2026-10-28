@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:grocery_app/consts.dart';
 import 'package:grocery_app/widgets/app_logo_verboose.dart';
 
 class SplashScreen extends StatelessWidget {
@@ -9,7 +10,7 @@ class SplashScreen extends StatelessWidget {
     return Scaffold(
       body: Stack(
         children: [
-          Container(color: Color(0xFF53B175)),
+          Container(color: PRIMARY_COLOR),
           Center(child: AppLogoVerboose()),
         ],
       ),
