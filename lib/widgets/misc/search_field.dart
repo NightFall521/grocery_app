@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
 class SearchField extends StatelessWidget {
   const SearchField({super.key});
@@ -14,7 +15,7 @@ class SearchField extends StatelessWidget {
             left: 15,
             right: 10,
           ), // right = gap to text
-          child: Icon(Icons.search),
+          child: SvgPicture.asset("assets/icons/search.svg"),
         ),
         prefixIconConstraints: const BoxConstraints(minWidth: 0, minHeight: 0),
         hintText: "Search Store",

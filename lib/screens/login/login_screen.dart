@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/screens/login/signup_screen.dart';
-import 'package:grocery_app/screens/main/home_screen.dart';
+import 'package:grocery_app/screens/main/main_screen.dart';
 import 'package:grocery_app/widgets/logos/app_logo_colored.dart';
 import 'package:grocery_app/widgets/misc/main_button.dart';
 import 'package:grocery_app/widgets/misc/title_text.dart';
@@ -60,7 +60,7 @@ class LoginScreen extends StatelessWidget {
                 text: "Login",
                 onPressed: () => Navigator.of(
                   context,
-                ).push(MaterialPageRoute(builder: (context) => HomeScreen())),
+                ).push(MaterialPageRoute(builder: (context) => MainScreen())),
               ),
               Expanded(flex: 20, child: SizedBox(height: 25)),
 

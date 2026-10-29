@@ -13,28 +13,24 @@ class HomeScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return SafeArea(
-      child: Scaffold(
-        body: Padding(
-          padding: const EdgeInsets.all(24),
-          child: SingleChildScrollView(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.center,
-              children: [
-                Center(child: AppLogoColored()),
-                SizedBox(height: 20),
-                LocationLabel(),
-                SizedBox(height: 20),
-                SearchField(),
-                SizedBox(height: 30),
+    return Padding(
+      padding: const EdgeInsets.all(24),
+      child: SingleChildScrollView(
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.center,
+          children: [
+            Center(child: AppLogoColored()),
+            SizedBox(height: 20),
+            LocationLabel(),
+            SizedBox(height: 20),
+            SearchField(),
+            SizedBox(height: 30),
 
-                BannerWidget(banners: "assets/banners/1.png"),
-                ExclusiveOfferSection(groceries: groceries),
-                BestSellingSection(groceries: groceries),
-                GroceriesSection(groceries: groceries),
-              ],
-            ),
-          ),
+            BannerWidget(banners: "assets/banners/1.png"),
+            ExclusiveOfferSection(groceries: groceries),
+            BestSellingSection(groceries: groceries),
+            GroceriesSection(groceries: groceries),
+          ],
         ),
       ),
     );

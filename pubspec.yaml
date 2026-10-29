@@ -10,12 +10,13 @@ dependencies:
   flutter:
     sdk: flutter
   flutter_svg: ^2.3.0
+  lucide_icons_flutter: ^4.0.1
   phone_input: ^1.0.3
 
 dev_dependencies:
+  flutter_lints: ^6.0.0
   flutter_test:
     sdk: flutter
-  flutter_lints: ^6.0.0
 
 flutter:
   uses-material-design: true
@@ -34,4 +35,4 @@ flutter:
     - assets/
     - assets/banners/
     - assets/groceries/
-
+    - assets/icons/
