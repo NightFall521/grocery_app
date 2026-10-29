@@ -14,9 +14,9 @@ class MainApp extends StatelessWidget {
     return MaterialApp(
       theme: ThemeData(
         fontFamily: 'Gilroy',
-        primaryColor: PRIMARY_COLOR,
+        primaryColor: primaryColor,
         textButtonTheme: TextButtonThemeData(
-          style: TextButton.styleFrom(foregroundColor: PRIMARY_COLOR),
+          style: TextButton.styleFrom(foregroundColor: primaryColor),
         ),
       ),
       debugShowCheckedModeBanner: false,

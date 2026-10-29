@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/screens/signin/code_screen.dart';
-import 'package:grocery_app/widgets/kyboard/keyboard_widget.dart';
-import 'package:grocery_app/widgets/my_back_button.dart';
-import 'package:grocery_app/widgets/onboarding_screen/sub_title_text.dart';
-import 'package:grocery_app/widgets/signin/phone_text_field.dart';
-import 'package:grocery_app/widgets/signin/proceed_button.dart';
-import 'package:grocery_app/widgets/title_text.dart';
+import 'package:grocery_app/widgets/misc/kyboard/keyboard_widget.dart';
+import 'package:grocery_app/widgets/misc/my_back_button.dart';
+import 'package:grocery_app/widgets/misc/title_text.dart';
+import 'package:grocery_app/widgets/screen_specific/onboarding_screen/sub_title_text.dart';
+import 'package:grocery_app/widgets/screen_specific/signin/phone_text_field.dart';
+import 'package:grocery_app/widgets/screen_specific/signin/proceed_button.dart';
 
 class PhoneNumberScreen extends StatelessWidget {
   const PhoneNumberScreen({super.key});

@@ -1,9 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import 'package:grocery_app/screens/login/signup_screen.dart';
-import 'package:grocery_app/widgets/main_button.dart';
-import 'package:grocery_app/widgets/onboarding_screen/sub_title_text.dart';
-import 'package:grocery_app/widgets/title_text.dart';
+import 'package:grocery_app/screens/main/home_screen.dart';
+import 'package:grocery_app/widgets/logos/app_logo_colored.dart';
+import 'package:grocery_app/widgets/misc/main_button.dart';
+import 'package:grocery_app/widgets/misc/title_text.dart';
+import 'package:grocery_app/widgets/screen_specific/onboarding_screen/sub_title_text.dart';
 
 class LoginScreen extends StatelessWidget {
   const LoginScreen({super.key});
@@ -17,7 +18,7 @@ class LoginScreen extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Center(child: SvgPicture.asset("assets/logo_colored.svg")),
+              Center(child: AppLogoColored()),
               Expanded(flex: 100, child: SizedBox()),
 
               TitleText(text: "Login"),
@@ -55,7 +56,12 @@ class LoginScreen extends StatelessWidget {
               Align(alignment: AlignmentGeometry.centerRight),
               Expanded(flex: 30, child: SizedBox()),
 
-              MainButton(text: "Login", onPressed: () {}),
+              MainButton(
+                text: "Login",
+                onPressed: () => Navigator.of(
+                  context,
+                ).push(MaterialPageRoute(builder: (context) => HomeScreen())),
+              ),
               Expanded(flex: 20, child: SizedBox(height: 25)),
 
               Center(

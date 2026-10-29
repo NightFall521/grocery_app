@@ -9,10 +9,12 @@ class GroceryAddButton extends StatelessWidget {
     return InkWell(
       onTap: () {},
       child: Container(
-        color: PRIMARY_COLOR,
         padding: const EdgeInsets.all(14),
-        decoration: BoxDecoration(borderRadius: BorderRadius.circular(16)),
-        child: Icon(Icons.add, size: 17),
+        decoration: BoxDecoration(
+          color: primaryColor,
+          borderRadius: BorderRadius.circular(16),
+        ),
+        child: Icon(Icons.add, size: 17, color: Colors.white),
       ),
     );
   }

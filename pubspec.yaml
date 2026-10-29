@@ -32,4 +32,6 @@ flutter:
           weight: 700
   assets:
     - assets/
+    - assets/banners/
+    - assets/groceries/
 

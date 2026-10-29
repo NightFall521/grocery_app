@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/screens/signin/signin_screen.dart';
-import 'package:grocery_app/widgets/app_logo.dart';
-import 'package:grocery_app/widgets/main_button.dart';
-import 'package:grocery_app/widgets/onboarding_screen/onboarding_title_text.dart';
-import 'package:grocery_app/widgets/onboarding_screen/sub_title_text.dart';
+import 'package:grocery_app/widgets/logos/app_logo.dart';
+import 'package:grocery_app/widgets/misc/main_button.dart';
+import 'package:grocery_app/widgets/screen_specific/onboarding_screen/onboarding_title_text.dart';
+import 'package:grocery_app/widgets/screen_specific/onboarding_screen/sub_title_text.dart';
 
 class OnboardingScreen extends StatelessWidget {
   const OnboardingScreen({super.key});

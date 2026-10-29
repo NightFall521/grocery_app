@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:grocery_app/widgets/kyboard/key_button.dart';
+import 'package:grocery_app/widgets/misc/kyboard/key_button.dart';
 
 const Map<String, String> phoneKeyboard = {
   "1": '',

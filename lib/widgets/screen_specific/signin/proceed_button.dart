@@ -11,7 +11,7 @@ class ProceedButton extends StatelessWidget {
     return InkWell(
       onTap: onTap,
       child: CircleAvatar(
-        backgroundColor: PRIMARY_COLOR,
+        backgroundColor: primaryColor,
         radius: 33,
         child: Icon(Icons.arrow_forward_ios, color: Colors.white),
       ),
