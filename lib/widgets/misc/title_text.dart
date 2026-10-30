@@ -7,11 +7,13 @@ class TitleText extends StatelessWidget {
     this.color = Colors.black,
     this.fontSize = 26,
     this.textAlign = TextAlign.left,
+    this.fontWeight = FontWeight.w600,
   });
   final double fontSize;
   final String text;
   final Color color;
   final TextAlign textAlign;
+  final FontWeight fontWeight;
 
   @override
   Widget build(BuildContext context) {
@@ -21,7 +23,7 @@ class TitleText extends StatelessWidget {
       style: TextStyle(
         color: color,
         fontSize: fontSize,
-        fontWeight: FontWeight.w600,
+        fontWeight: fontWeight,
       ),
     );
   }
