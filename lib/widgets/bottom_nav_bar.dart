@@ -1,20 +1,20 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
-class BottomNavBar extends StatefulWidget {
-  const BottomNavBar({super.key});
+class BottomNavBar extends StatelessWidget {
+  final int selectedIndex;
+  final ValueChanged<int> onTap;
 
-  @override
-  State<BottomNavBar> createState() => _BottomNavBarState();
-}
-
-class _BottomNavBarState extends State<BottomNavBar> {
-  int selectedIndex = 0;
+  const BottomNavBar({
+    super.key,
+    required this.selectedIndex,
+    required this.onTap,
+  });
 
   static const green = Color(0xFF53B175);
   static const grey = Color(0xFF181725);
 
-  final List<({String label, String icon})> items = [
+  static final List<({String label, String icon})> items = [
     (label: 'Shop', icon: "shop"),
     (label: 'Explore', icon: "explore"),
     (label: 'Cart', icon: "cart"),
@@ -41,11 +41,7 @@ class _BottomNavBarState extends State<BottomNavBar> {
 
               return Expanded(
                 child: InkWell(
-                  onTap: () {
-                    setState(() {
-                      selectedIndex = index;
-                    });
-                  },
+                  onTap: () => onTap(index),
                   borderRadius: BorderRadius.circular(12),
                   child: Padding(
                     padding: const EdgeInsets.symmetric(vertical: 4),

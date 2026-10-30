@@ -1,0 +1,46 @@
+import 'package:flutter/material.dart';
+import 'package:grocery_app/data/product_category.dart';
+import 'package:grocery_app/screens/main/product_category_screen.dart';
+import 'package:grocery_app/widgets/misc/title_text.dart';
+
+class ProductCategoryWidget extends StatelessWidget {
+  const ProductCategoryWidget({super.key, required this.category});
+
+  final ProductCategory category;
+
+  @override
+  Widget build(BuildContext context) {
+    return InkWell(
+      onTap: () => Navigator.of(context).push(
+        MaterialPageRoute(
+          builder: (context) => ProductCategoryScreen(category: category),
+        ),
+      ),
+      child: Container(
+        padding: EdgeInsets.fromLTRB(25, 25, 25, 26),
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(18),
+          border: Border.all(
+            color: category.color.withOpacity(category.strokeOpacity),
+          ),
+          color: category.color.withOpacity(category.containerOpacity),
+        ),
+        child: Column(
+          children: [
+            Image.asset(
+              "assets/food_categories/${category.photoName}.png",
+              height: 84,
+            ),
+            SizedBox(height: 18),
+            TitleText(
+              text: category.label,
+              fontSize: 16,
+              fontWeight: FontWeight.w700,
+              textAlign: TextAlign.center,
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
