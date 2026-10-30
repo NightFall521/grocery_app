@@ -1,5 +1,6 @@
 import 'dart:ui';
 
+import 'package:grocery_app/data/cart_item.dart';
 import 'package:grocery_app/data/grocery.dart';
 import 'package:grocery_app/data/product_category.dart';
 
@@ -90,5 +91,37 @@ final groceries = [
     price: 4.99,
     pictureURI: "assets/groceries/pepsi.png",
     category: ProductCategory.beverages,
+  ),
+];
+
+final cartItems = [
+  CartItem(
+    title: "Organic Bananas",
+    subtitle: "7pcs",
+    price: 4.99,
+    pictureURI: "assets/groceries/banana.png",
+    category: ProductCategory.fruitsVeggies,
+  ),
+
+  CartItem(
+    title: "Bell Pepper Red",
+    subtitle: "1kg",
+    price: 4.99,
+    pictureURI: "assets/groceries/bell_pepper.png",
+    category: ProductCategory.fruitsVeggies,
+  ),
+  CartItem(
+    title: "Ginger",
+    subtitle: "250gm",
+    price: 3.99,
+    pictureURI: "assets/groceries/ginger.png",
+    category: ProductCategory.fruitsVeggies,
+  ),
+  CartItem(
+    title: "Beef Bone",
+    subtitle: "1kg",
+    price: 14.99,
+    pictureURI: "assets/groceries/beef.png",
+    category: ProductCategory.meatFish,
   ),
 ];
