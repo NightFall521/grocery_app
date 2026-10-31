@@ -1,0 +1,30 @@
+import 'package:flutter/material.dart';
+import 'package:grocery_app/consts.dart';
+import 'package:grocery_app/screens/main/shop/widgets/banner_widget.dart';
+import 'package:grocery_app/screens/main/shop/widgets/sections/best_selling_section.dart';
+import 'package:grocery_app/screens/main/shop/widgets/sections/exclusive_offer_section.dart';
+import 'package:grocery_app/screens/main/shop/widgets/sections/groceries_section.dart';
+
+class ShopScreen extends StatelessWidget {
+  const ShopScreen({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return SafeArea(
+      child: Padding(
+        padding: const EdgeInsets.all(24),
+        child: SingleChildScrollView(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.center,
+            children: [
+              BannerWidget(banners: "assets/banners/1.png"),
+              ExclusiveOfferSection(groceries: groceries),
+              BestSellingSection(groceries: groceries),
+              GroceriesSection(groceries: groceries),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}

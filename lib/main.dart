@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/consts.dart';
-import 'package:grocery_app/screens/onboarding_screen.dart';
+import 'package:grocery_app/screens/onboarding/onboarding_screen.dart';
 
 void main() {
   runApp(const MainApp());

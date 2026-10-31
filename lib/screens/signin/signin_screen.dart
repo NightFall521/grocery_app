@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/screens/signin/phone_number_screen.dart';
-import 'package:grocery_app/widgets/misc/title_text.dart';
-import 'package:grocery_app/widgets/screen_specific/onboarding_screen/sub_title_text.dart';
-import 'package:grocery_app/widgets/screen_specific/signin/facebook_button.dart';
-import 'package:grocery_app/widgets/screen_specific/signin/google_button.dart';
-import 'package:grocery_app/widgets/screen_specific/signin/phone_text_field.dart';
+import 'package:grocery_app/screens/signin/widgets/facebook_button.dart';
+import 'package:grocery_app/screens/signin/widgets/google_button.dart';
+import 'package:grocery_app/screens/signin/widgets/phone_text_field.dart';
+import 'package:grocery_app/widgets/common/text/sub_title_text.dart';
+import 'package:grocery_app/widgets/common/text/title_text.dart';
 
 class SigninScreen extends StatelessWidget {
   const SigninScreen({super.key});

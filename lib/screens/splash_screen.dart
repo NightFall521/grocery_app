@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/consts.dart';
-import 'package:grocery_app/widgets/logos/app_logo_verboose.dart';
+import 'package:grocery_app/widgets/common/logos/app_logo_verboose.dart';
 
 class SplashScreen extends StatelessWidget {
   const SplashScreen({super.key});

@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:grocery_app/screens/login/login_screen.dart';
-import 'package:grocery_app/widgets/misc/main_button.dart';
-import 'package:grocery_app/widgets/misc/my_back_button.dart';
-import 'package:grocery_app/widgets/misc/title_text.dart';
-import 'package:grocery_app/widgets/screen_specific/onboarding_screen/sub_title_text.dart';
+import 'package:grocery_app/widgets/common/main_button.dart';
+import 'package:grocery_app/widgets/common/my_back_button.dart';
+import 'package:grocery_app/widgets/common/text/sub_title_text.dart';
+import 'package:grocery_app/widgets/common/text/title_text.dart';
 
 class SelectLocationScreen extends StatelessWidget {
   const SelectLocationScreen({super.key});
