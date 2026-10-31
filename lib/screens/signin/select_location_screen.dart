@@ -19,12 +19,12 @@ class SelectLocationScreen extends StatelessWidget {
           children: [
             SizedBox(height: 44),
             MyBackButton(),
-            Expanded(flex: 44, child: SizedBox()),
+            Spacer(flex: 44),
             Center(child: SvgPicture.asset("assets/location.svg")),
-            Expanded(flex: 40, child: SizedBox()),
+            Spacer(flex: 40),
 
             Center(child: TitleText(text: "Select Your Location")),
-            Expanded(flex: 15, child: SizedBox()),
+            Spacer(flex: 15),
             Center(
               child: SubTitleText(
                 text:
@@ -32,7 +32,7 @@ class SelectLocationScreen extends StatelessWidget {
                 textAlign: TextAlign.center,
               ),
             ),
-            Expanded(flex: 89, child: SizedBox()),
+            Spacer(flex: 89),
 
             SubTitleText(text: "Your Zone"),
 
@@ -51,7 +51,7 @@ class SelectLocationScreen extends StatelessWidget {
               ],
               onChanged: (value) {},
             ),
-            Expanded(flex: 30, child: SizedBox()),
+            Spacer(flex: 30),
 
             SubTitleText(text: "Your Area"),
 
@@ -69,7 +69,7 @@ class SelectLocationScreen extends StatelessWidget {
               items: const [],
               onChanged: (value) {},
             ),
-            Expanded(flex: 40, child: SizedBox()),
+            Spacer(flex: 40),
 
             MainButton(
               text: "Submit",
@@ -78,7 +78,7 @@ class SelectLocationScreen extends StatelessWidget {
                 (route) => false,
               ),
             ),
-            Expanded(flex: 64, child: SizedBox()),
+            Spacer(flex: 64),
           ],
         ),
       ),

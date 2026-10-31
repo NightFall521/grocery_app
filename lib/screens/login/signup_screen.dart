@@ -19,15 +19,15 @@ class SignUpScreen extends StatelessWidget {
             children: [
               Center(child: AppLogoColored()),
 
-              Expanded(flex: 100, child: SizedBox()),
+              Spacer(flex: 100),
 
               TitleText(text: "Sign Up"),
 
-              Expanded(flex: 10, child: SizedBox()),
+              Spacer(flex: 10),
 
               SubTitleText(text: "Enter your credentials to continue"),
 
-              Expanded(flex: 40, child: SizedBox()),
+              Spacer(flex: 40),
 
               SubTitleText(text: "Username"),
 
@@ -39,7 +39,7 @@ class SignUpScreen extends StatelessWidget {
                 style: TextStyle(fontWeight: FontWeight.w500),
               ),
 
-              Expanded(flex: 30, child: SizedBox()),
+              Spacer(flex: 30),
 
               SubTitleText(text: "Email"),
 
@@ -53,7 +53,7 @@ class SignUpScreen extends StatelessWidget {
                 style: TextStyle(fontWeight: FontWeight.w500),
               ),
 
-              Expanded(flex: 30, child: SizedBox()),
+              Spacer(flex: 30),
 
               SubTitleText(text: "Password"),
 
@@ -67,18 +67,18 @@ class SignUpScreen extends StatelessWidget {
                 style: TextStyle(fontWeight: FontWeight.w500),
               ),
 
-              Expanded(flex: 20, child: SizedBox()),
+              Spacer(flex: 20),
 
               SubTitleText(
                 text:
                     "By continuing you agree to our Terms of Service\nand Privacy Policy.",
               ),
 
-              Expanded(flex: 30, child: SizedBox()),
+              Spacer(flex: 30),
 
               MainButton(text: "Sign Up", onPressed: () {}),
 
-              Expanded(flex: 20, child: SizedBox()),
+              Spacer(flex: 20),
 
               Center(
                 child: Row(
@@ -95,7 +95,7 @@ class SignUpScreen extends StatelessWidget {
                 ),
               ),
 
-              Expanded(flex: 100, child: SizedBox()),
+              Spacer(flex: 100),
             ],
           ),
         ),

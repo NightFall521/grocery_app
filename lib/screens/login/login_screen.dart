@@ -19,15 +19,15 @@ class LoginScreen extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Center(child: AppLogoColored()),
-              Expanded(flex: 100, child: SizedBox()),
+              Spacer(flex: 100),
 
               TitleText(text: "Login"),
-              Expanded(flex: 10, child: SizedBox()),
+              Spacer(flex: 10),
               SubTitleText(
                 text: "Enter your emails and password",
                 textAlign: TextAlign.center,
               ),
-              Expanded(flex: 40, child: SizedBox()),
+              Spacer(flex: 40),
 
               SubTitleText(text: "Email"),
 
@@ -39,7 +39,7 @@ class LoginScreen extends StatelessWidget {
                 ),
                 style: TextStyle(fontWeight: FontWeight.w500),
               ),
-              Expanded(flex: 30, child: SizedBox()),
+              Spacer(flex: 30),
 
               SubTitleText(text: "Password"),
               TextField(
@@ -51,10 +51,10 @@ class LoginScreen extends StatelessWidget {
                 ),
                 style: TextStyle(fontWeight: FontWeight.w500),
               ),
-              Expanded(flex: 20, child: SizedBox()),
+              Spacer(flex: 20),
 
               Align(alignment: AlignmentGeometry.centerRight),
-              Expanded(flex: 30, child: SizedBox()),
+              Spacer(flex: 30),
 
               MainButton(
                 text: "Login",
@@ -62,7 +62,7 @@ class LoginScreen extends StatelessWidget {
                   context,
                 ).push(MaterialPageRoute(builder: (context) => MainScreen())),
               ),
-              Expanded(flex: 20, child: SizedBox(height: 25)),
+              Spacer(flex: 20),
 
               Center(
                 child: Row(
@@ -78,7 +78,7 @@ class LoginScreen extends StatelessWidget {
                   ],
                 ),
               ),
-              Expanded(flex: 150, child: SizedBox()),
+              Spacer(flex: 150),
             ],
           ),
         ),

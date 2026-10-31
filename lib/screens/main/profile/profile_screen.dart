@@ -23,7 +23,6 @@ class ProfileScreen extends StatelessWidget {
         child: Column(
           children: [
             ProfileRow(),
-
             Expanded(
               child: ListView.builder(
                 itemCount: items.length,

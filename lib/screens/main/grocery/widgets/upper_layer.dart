@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_rating_bar/flutter_rating_bar.dart';
 import 'package:grocery_app/data/grocery.dart';
-import 'package:grocery_app/screens/main/grocery/widgets/expandable_widget.dart';
-import 'package:grocery_app/screens/main/grocery/widgets/order_counter_button.dart';
-import 'package:grocery_app/screens/main/grocery/widgets/top_container_content.dart';
+import 'package:grocery_app/screens/main/grocery/widgets/upper_layer/expandable_widget.dart';
+import 'package:grocery_app/screens/main/grocery/widgets/upper_layer/order_counter_button.dart';
+import 'package:grocery_app/screens/main/grocery/widgets/upper_layer/top_container_content.dart';
 import 'package:grocery_app/widgets/common/main_button.dart';
 import 'package:grocery_app/widgets/common/my_divider.dart';
 import 'package:grocery_app/widgets/common/text/sub_title_text.dart';
@@ -20,7 +20,7 @@ class UpperLayer extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Expanded(flex: 8, child: SizedBox()),
+          Spacer(flex: 8),
           Expanded(flex: 319, child: TopContainerContent()),
           Expanded(
             flex: 402,

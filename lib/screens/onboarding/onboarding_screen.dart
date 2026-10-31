@@ -1,9 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:grocery_app/screens/onboarding/widgets/onboarding_title_text.dart';
+import 'package:grocery_app/screens/onboarding/widgets/onboarding_text_section.dart';
 import 'package:grocery_app/screens/signin/signin_screen.dart';
 import 'package:grocery_app/widgets/common/logos/app_logo.dart';
 import 'package:grocery_app/widgets/common/main_button.dart';
-import 'package:grocery_app/widgets/common/text/sub_title_text.dart';
 
 class OnboardingScreen extends StatelessWidget {
   const OnboardingScreen({super.key});
@@ -16,7 +15,7 @@ class OnboardingScreen extends StatelessWidget {
           Image.asset("assets/onboarding.png"),
           Column(
             children: [
-              Expanded(flex: 1, child: SizedBox()),
+              Spacer(flex: 1),
               Expanded(
                 flex: 1,
                 child: Center(
@@ -24,19 +23,11 @@ class OnboardingScreen extends StatelessWidget {
                     padding: const EdgeInsets.all(30.0),
                     child: Column(
                       children: [
-                        Expanded(flex: 31, child: SizedBox()),
+                        Spacer(flex: 31),
                         AppLogo(),
-                        Expanded(flex: 35, child: SizedBox()),
-                        OnboardingTitleText(
-                          text: "Welcome to our store",
-                          color: Colors.white,
-                          fontSize: 48,
-                        ),
-                        SubTitleText(
-                          text: "Get your groceries in as fast as one hour",
-                          color: Colors.white70,
-                        ),
-                        Expanded(flex: 40, child: SizedBox()),
+                        Spacer(flex: 35),
+                        OnboardingTextSection(),
+                        Spacer(flex: 40),
 
                         MainButton(
                           text: "Get Started",
@@ -47,7 +38,7 @@ class OnboardingScreen extends StatelessWidget {
                                 ),
                               ),
                         ),
-                        Expanded(flex: 90, child: SizedBox()),
+                        Spacer(flex: 90),
                       ],
                     ),
                   ),

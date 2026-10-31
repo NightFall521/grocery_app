@@ -24,16 +24,16 @@ class CodeScreen extends StatelessWidget {
                 children: [
                   SizedBox(height: 44),
                   MyBackButton(),
-                  Expanded(flex: 66, child: SizedBox()),
+                  Spacer(flex: 66),
 
                   TitleText(text: "Enter your 4-digit code"),
-                  Expanded(flex: 26, child: SizedBox()),
+                  Spacer(flex: 26),
                   SubTitleText(text: "Code"),
 
                   TextField(
                     decoration: InputDecoration(border: UnderlineInputBorder()),
                   ),
-                  Expanded(flex: 222, child: SizedBox()),
+                  Spacer(flex: 222),
                   Align(
                     alignment: AlignmentGeometry.centerRight,
                     child: ProceedButton(

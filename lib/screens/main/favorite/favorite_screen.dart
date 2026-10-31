@@ -1,9 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/consts.dart';
 import 'package:grocery_app/data/product_category.dart';
+import 'package:grocery_app/screens/main/favorite/widgets/favorite_header_section.dart';
 import 'package:grocery_app/screens/main/favorite/widgets/grocery_row.dart';
-import 'package:grocery_app/widgets/common/my_divider.dart';
-import 'package:grocery_app/widgets/common/text/title_text.dart';
 
 class FavoriteScreen extends StatelessWidget {
   const FavoriteScreen({super.key});
@@ -19,14 +18,7 @@ class FavoriteScreen extends StatelessWidget {
           padding: const EdgeInsets.all(8),
           child: Column(
             children: [
-              TitleText(
-                text: "Favorite",
-                fontSize: 20,
-                fontWeight: FontWeight.bold,
-                gap: 0,
-              ),
-              SizedBox(height: 30),
-              MyDivider(),
+              FavoriteHeaderSection(),
               Expanded(
                 child: ListView.builder(
                   itemCount: items.length,

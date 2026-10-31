@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:grocery_app/screens/main/grocery/widgets/top_container.dart';
+import 'package:grocery_app/screens/main/grocery/widgets/bottom_layer/top_container.dart';
 
 class BottomLayer extends StatelessWidget {
   const BottomLayer({super.key});
@@ -9,7 +9,7 @@ class BottomLayer extends StatelessWidget {
     return Column(
       children: [
         Expanded(flex: 371, child: TopContainer()),
-        Expanded(flex: 508, child: SizedBox()),
+        Spacer(flex: 508),
       ],
     );
   }

@@ -4,6 +4,7 @@ import 'package:grocery_app/screens/main/shop/widgets/banner_widget.dart';
 import 'package:grocery_app/screens/main/shop/widgets/sections/best_selling_section.dart';
 import 'package:grocery_app/screens/main/shop/widgets/sections/exclusive_offer_section.dart';
 import 'package:grocery_app/screens/main/shop/widgets/sections/groceries_section.dart';
+import 'package:grocery_app/screens/main/shop/widgets/shop_header_section.dart';
 
 class ShopScreen extends StatelessWidget {
   const ShopScreen({super.key});
@@ -17,6 +18,7 @@ class ShopScreen extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
+              ShopHeaderSection(),
               BannerWidget(banners: "assets/banners/1.png"),
               ExclusiveOfferSection(groceries: groceries),
               BestSellingSection(groceries: groceries),

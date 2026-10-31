@@ -26,10 +26,10 @@ class PhoneNumberScreen extends StatelessWidget {
                 children: [
                   SizedBox(height: 44),
                   MyBackButton(),
-                  Expanded(flex: 66, child: SizedBox()),
+                  Spacer(flex: 66),
 
                   TitleText(text: "Enter your mobile number"),
-                  Expanded(flex: 26, child: SizedBox()),
+                  Spacer(flex: 26),
                   SubTitleText(text: "Mobile Number"),
                   Hero(
                     tag: "phone",
@@ -38,7 +38,7 @@ class PhoneNumberScreen extends StatelessWidget {
                       child: PhoneTextField(),
                     ),
                   ),
-                  Expanded(flex: 222, child: SizedBox()),
+                  Spacer(flex: 222),
                   Align(
                     alignment: AlignmentGeometry.centerRight,
                     child: ProceedButton(

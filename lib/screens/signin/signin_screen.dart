@@ -27,12 +27,12 @@ class SigninScreen extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Expanded(flex: 50, child: SizedBox()),
+                  const Spacer(flex: 50),
                   TitleText(
                     text: "Get your groceries with nectar",
                     textAlign: TextAlign.left,
                   ),
-                  const Expanded(flex: 30, child: SizedBox()),
+                  const Spacer(flex: 30),
                   Hero(
                     tag: "phone",
                     child: Material(
@@ -51,18 +51,18 @@ class SigninScreen extends StatelessWidget {
                       ),
                     ),
                   ),
-                  const Expanded(flex: 40, child: SizedBox()),
+                  const Spacer(flex: 40),
                   Center(
                     child: SubTitleText(
                       text: "Or connect with social media",
                       color: const Color(0xFF828282),
                     ),
                   ),
-                  const Expanded(flex: 38, child: SizedBox()),
+                  const Spacer(flex: 38),
                   GoogleButton(),
-                  const Expanded(flex: 20, child: SizedBox()),
+                  const Spacer(flex: 20),
                   FacebookButton(),
-                  const Expanded(flex: 70, child: SizedBox()),
+                  const Spacer(flex: 70),
                 ],
               ),
             ),
