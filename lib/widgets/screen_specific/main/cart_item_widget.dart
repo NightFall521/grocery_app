@@ -63,7 +63,10 @@ class CartItemWidget extends StatelessWidget {
                         child: const Icon(Icons.close),
                       ),
                     ),
-                    TitleText(text: "\$${cartItem.price.toStringAsFixed(2)}"),
+                    TitleText(
+                      text: "\$${cartItem.price.toStringAsFixed(2)}",
+                      fontSize: 18,
+                    ),
                   ],
                 ),
               ],

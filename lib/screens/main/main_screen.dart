@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/screens/main/cart_screen.dart';
 import 'package:grocery_app/screens/main/explore_screen.dart';
+import 'package:grocery_app/screens/main/favorite_screen.dart';
 import 'package:grocery_app/screens/main/home_screen.dart';
 import 'package:grocery_app/widgets/bottom_nav_bar.dart';
 
@@ -18,7 +19,7 @@ class _MainScreenState extends State<MainScreen> {
     const HomeScreen(),
     const ExploreScreen(),
     const CartScreen(),
-    const ExploreScreen(),
+    const FavoriteScreen(),
     const ExploreScreen(),
   ];
   @override
