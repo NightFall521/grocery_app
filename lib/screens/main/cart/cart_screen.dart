@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/screens/main/cart/widgets/cart_items.dart';
 import 'package:grocery_app/screens/main/cart/widgets/my_cart_title.dart';
+import 'package:grocery_app/screens/main/checkout_bottom_sheet/checkout_bottom_sheet.dart';
+import 'package:grocery_app/widgets/common/main_button.dart';
 import 'package:grocery_app/widgets/common/my_divider.dart';
 
 class CartScreen extends StatelessWidget {
@@ -18,6 +20,25 @@ class CartScreen extends StatelessWidget {
               SizedBox(height: 30),
               MyDivider(),
               CartItems(),
+              MainButton(
+                text: "Go to Checkout",
+                onPressed: () => Navigator.of(context).push(
+                  ModalBottomSheetRoute(
+                    shape: const RoundedRectangleBorder(
+                      borderRadius: BorderRadius.vertical(
+                        top: Radius.circular(19),
+                      ),
+                    ),
+
+                    clipBehavior: Clip.antiAlias,
+                    isScrollControlled: true,
+                    backgroundColor: Colors.transparent,
+                    builder: (context) {
+                      return const CheckoutBottomSheet();
+                    },
+                  ),
+                ),
+              ),
             ],
           ),
         ),
