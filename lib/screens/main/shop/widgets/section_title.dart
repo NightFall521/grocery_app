@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/widgets/common/text/title_text.dart';
 
+//? all sections in shop screen have a section title
+
 class SectionTitle extends StatelessWidget {
   const SectionTitle({super.key, required this.text, required this.onPressed});
 

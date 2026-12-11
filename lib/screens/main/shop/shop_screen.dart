@@ -6,6 +6,8 @@ import 'package:grocery_app/screens/main/shop/widgets/sections/exclusive_offer_s
 import 'package:grocery_app/screens/main/shop/widgets/sections/groceries_section.dart';
 import 'package:grocery_app/screens/main/shop/widgets/shop_header_section.dart';
 
+//? the shop screen
+
 class ShopScreen extends StatelessWidget {
   const ShopScreen({super.key});
 
@@ -18,6 +20,7 @@ class ShopScreen extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
+              //? the sections
               ShopHeaderSection(),
               BannerWidget(
                 banners: [

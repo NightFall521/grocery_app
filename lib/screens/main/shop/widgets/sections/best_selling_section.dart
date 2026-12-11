@@ -3,6 +3,8 @@ import 'package:grocery_app/data/grocery.dart';
 import 'package:grocery_app/screens/main/shop/widgets/section_title.dart';
 import 'package:grocery_app/widgets/components/grocery/grocery_card.dart';
 
+//? the shop screen's best selling section.
+
 class BestSellingSection extends StatelessWidget {
   const BestSellingSection({super.key, required this.groceries});
 
@@ -14,6 +16,7 @@ class BestSellingSection extends StatelessWidget {
       children: [
         SectionTitle(text: "Best Selling", onPressed: () {}),
         SizedBox(height: 19),
+        //? grocery items
         SizedBox(
           height: 250,
           child: ListView.separated(

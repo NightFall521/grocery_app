@@ -4,6 +4,8 @@ import 'package:grocery_app/screens/main/shop/widgets/groceries_category_widget.
 import 'package:grocery_app/screens/main/shop/widgets/section_title.dart';
 import 'package:grocery_app/widgets/components/grocery/grocery_card.dart';
 
+//? the shop screen's groceries section
+
 class GroceriesSection extends StatelessWidget {
   const GroceriesSection({super.key, required this.groceries});
 
@@ -15,6 +17,8 @@ class GroceriesSection extends StatelessWidget {
       children: [
         SectionTitle(text: "Groceries", onPressed: () {}),
         SizedBox(height: 19),
+        //TODO: change to ListView.builder when the client clarifies if these are the same as the cart categories or not
+        //? the shop page grocery categories..
         SizedBox(
           height: 110,
           child: ListView(
@@ -35,6 +39,7 @@ class GroceriesSection extends StatelessWidget {
           ),
         ),
         SizedBox(height: 20),
+        //? grocery items
         SizedBox(
           height: 250,
           child: ListView.separated(
