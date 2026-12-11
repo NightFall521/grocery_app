@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/consts.dart';
-import 'package:grocery_app/screens/main/shop/widgets/banner_widget.dart';
+import 'package:grocery_app/screens/main/shop/widgets/sections/banner_widget.dart';
 import 'package:grocery_app/screens/main/shop/widgets/sections/best_selling_section.dart';
 import 'package:grocery_app/screens/main/shop/widgets/sections/exclusive_offer_section.dart';
 import 'package:grocery_app/screens/main/shop/widgets/sections/groceries_section.dart';
@@ -19,9 +19,15 @@ class ShopScreen extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
               ShopHeaderSection(),
-              BannerWidget(banners: "assets/banners/1.png"),
-              ExclusiveOfferSection(groceries: groceries),
-              BestSellingSection(groceries: groceries),
+              BannerWidget(
+                banners: [
+                  "assets/banners/1.png",
+                  "assets/banners/1.png",
+                  "assets/banners/1.png",
+                ],
+              ),
+              ExclusiveOfferSection(groceries: exclusiveOffers),
+              BestSellingSection(groceries: bestSelling),
               GroceriesSection(groceries: groceries),
             ],
           ),

@@ -125,3 +125,6 @@ final cartItems = [
     category: ProductCategory.meatFish,
   ),
 ];
+
+final exclusiveOffers = [groceries[0], groceries[1], groceries[4]];
+final bestSelling = [groceries[2], groceries[3]];
