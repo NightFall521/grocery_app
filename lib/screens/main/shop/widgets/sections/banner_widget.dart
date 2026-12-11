@@ -12,38 +12,50 @@ class BannerWidget extends StatefulWidget {
 
 class _BannerState extends State<BannerWidget> {
   int index = 0;
+  double dragOffset = 0;
 
   @override
   Widget build(BuildContext context) {
-    return GestureDetector(
-      //? swipe right, swipe left...
-      onHorizontalDragEnd: (details) {
-        final velocity = details.primaryVelocity ?? 0;
+    return Stack(
+      children: [
+        GestureDetector(
+          onHorizontalDragUpdate: (details) {
+            setState(() {
+              dragOffset += details.delta.dx;
+            });
+          },
+          onHorizontalDragEnd: (details) {
+            final width = context.size!.width;
 
-        setState(() {
-          if (velocity < 0) {
-            // Swipe left -> next
-            index = (index + 1) % widget.banners.length;
-          } else if (velocity > 0) {
-            // Swipe right -> previous
-            index = (index - 1 + widget.banners.length) % widget.banners.length;
-          }
-        });
-      },
-      child: Stack(
-        children: [
-          Image.asset(widget.banners[index]),
-          Positioned.fill(
-            child: Align(
-              alignment: Alignment.bottomCenter,
-              child: ProgressPoints(
-                n: widget.banners.length,
-                selectedIndex: index,
-              ),
+            setState(() {
+              if (dragOffset.abs() > width * 0.2) {
+                if (dragOffset < 0) {
+                  index = (index + 1) % widget.banners.length;
+                } else {
+                  index =
+                      (index - 1 + widget.banners.length) %
+                      widget.banners.length;
+                }
+              }
+
+              dragOffset = 0;
+            });
+          },
+          child: Transform.translate(
+            offset: Offset(dragOffset, 0),
+            child: Image.asset(widget.banners[index]),
+          ),
+        ),
+        Positioned.fill(
+          child: Align(
+            alignment: Alignment.bottomCenter,
+            child: ProgressPoints(
+              n: widget.banners.length,
+              selectedIndex: index,
             ),
           ),
-        ],
-      ),
+        ),
+      ],
     );
   }
 }
