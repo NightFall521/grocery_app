@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:grocery_app/screens/main/shop/widgets/banner/progress_points.dart';
 
@@ -13,6 +15,32 @@ class BannerWidget extends StatefulWidget {
 class _BannerState extends State<BannerWidget> {
   int index = 0;
   double dragOffset = 0;
+  Timer? autoSwipeTimer;
+
+  @override
+  void initState() {
+    super.initState();
+    startAutoSwipe();
+  }
+
+  void startAutoSwipe() {
+    autoSwipeTimer?.cancel();
+
+    autoSwipeTimer = Timer.periodic(const Duration(seconds: 7), (_) {
+      if (!mounted || widget.banners.isEmpty) return;
+
+      setState(() {
+        index = (index + 1) % widget.banners.length;
+        dragOffset = 0;
+      });
+    });
+  }
+
+  @override
+  void dispose() {
+    autoSwipeTimer?.cancel();
+    super.dispose();
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -25,6 +53,7 @@ class _BannerState extends State<BannerWidget> {
             });
           },
           onHorizontalDragEnd: (details) {
+            startAutoSwipe();
             final width = context.size!.width;
 
             setState(() {
