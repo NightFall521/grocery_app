@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/widgets/common/text/title_text.dart';
 
+//? cart screen's header
+
 class MyCartTitle extends StatelessWidget {
   const MyCartTitle({super.key});
 

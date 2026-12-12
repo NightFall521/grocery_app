@@ -4,6 +4,7 @@ import 'package:grocery_app/widgets/common/my_divider.dart';
 import 'package:grocery_app/widgets/common/text/title_text.dart';
 import 'package:grocery_app/widgets/components/grocery/order_counter_button.dart';
 
+//? cart item
 class CartItemWidget extends StatelessWidget {
   const CartItemWidget({super.key, required this.cartItem});
 
@@ -19,34 +20,28 @@ class CartItemWidget extends StatelessWidget {
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
+                //? grocery image
                 Image.asset(cartItem.pictureURI, height: 80, width: 80),
                 SizedBox(width: 30),
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Row(
-                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                        children: [
-                          TitleText(
-                            text: cartItem.title,
-                            fontSize: 16,
-                            fontWeight: FontWeight.bold,
-                          ),
-                        ],
+                      //? grocery name
+                      TitleText(
+                        text: cartItem.title,
+                        fontSize: 16,
+                        fontWeight: FontWeight.bold,
                       ),
-
+                      //? unitary quantity
                       TitleText(
                         text: cartItem.subtitle,
                         color: Color(0xFF7C7C7C),
                         fontSize: 14,
                         fontWeight: FontWeight.w500,
                       ),
-                      Row(
-                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [OrderCounterButton()],
-                      ),
+                      //? change number of orders
+                      OrderCounterButton(),
                     ],
                   ),
                 ),
@@ -54,6 +49,7 @@ class CartItemWidget extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.end,
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: [
+                    //? remove action button
                     InkWell(
                       onTap: () {},
                       customBorder: const CircleBorder(),
@@ -63,6 +59,7 @@ class CartItemWidget extends StatelessWidget {
                         child: const Icon(Icons.close),
                       ),
                     ),
+                    //? price
                     TitleText(
                       text: "\$${cartItem.price.toStringAsFixed(2)}",
                       fontSize: 18,

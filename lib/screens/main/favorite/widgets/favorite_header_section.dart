@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:grocery_app/widgets/common/my_divider.dart';
 import 'package:grocery_app/widgets/common/text/title_text.dart';
 
+//? header of favorite screen
 class FavoriteHeaderSection extends StatelessWidget {
   const FavoriteHeaderSection({super.key});
 

@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/widgets/common/text/title_text.dart';
 
+//? title in explore screen header
 class FindProductsTitle extends StatelessWidget {
   const FindProductsTitle({super.key});
 
