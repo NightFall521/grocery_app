@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:grocery_app/screens/onboarding/widgets/onboarding_title_text.dart';
 import 'package:grocery_app/widgets/common/text/sub_title_text.dart';
 
+//? onboarding screen text content
 class OnboardingTextSection extends StatelessWidget {
   const OnboardingTextSection({super.key});
 

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:grocery_app/screens/login/login_screen.dart';
+import 'package:grocery_app/screens/auth/login_screen.dart';
 import 'package:grocery_app/widgets/common/main_button.dart';
 import 'package:grocery_app/widgets/common/my_back_button.dart';
 import 'package:grocery_app/widgets/common/text/sub_title_text.dart';
