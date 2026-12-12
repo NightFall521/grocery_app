@@ -6,6 +6,8 @@ import 'package:grocery_app/widgets/common/my_back_button.dart';
 import 'package:grocery_app/widgets/common/text/sub_title_text.dart';
 import 'package:grocery_app/widgets/common/text/title_text.dart';
 
+//? confirmation code screen
+
 class CodeScreen extends StatelessWidget {
   const CodeScreen({super.key});
 
@@ -22,18 +24,23 @@ class CodeScreen extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
+                  //? header
                   SizedBox(height: 44),
                   MyBackButton(),
                   Spacer(flex: 66),
 
+                  //? title
                   TitleText(text: "Enter your 4-digit code"),
                   Spacer(flex: 26),
                   SubTitleText(text: "Code"),
 
+                  //? code field
                   TextField(
                     decoration: InputDecoration(border: UnderlineInputBorder()),
                   ),
                   Spacer(flex: 222),
+
+                  //? go to select location screen
                   Align(
                     alignment: AlignmentGeometry.centerRight,
                     child: ProceedButton(

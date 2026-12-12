@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+//? keys for the custom keyboard
+
 class KeyButton extends StatelessWidget {
   const KeyButton({super.key, this.number = "", this.chars = ""});
 
@@ -9,6 +11,7 @@ class KeyButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return number == chars
+        //? transparent style
         ? TextButton(
             onPressed: () {},
             child: Text(
@@ -17,6 +20,7 @@ class KeyButton extends StatelessWidget {
             ),
           )
         : chars == ""
+        //? white button style, number only
         ? ElevatedButton(
             onPressed: () {},
             style: ElevatedButton.styleFrom(shape: RoundedRectangleBorder()),
@@ -26,6 +30,7 @@ class KeyButton extends StatelessWidget {
               style: TextStyle(color: Colors.black, fontSize: 23),
             ),
           )
+        //? white button style, numbers and chars in one
         : ElevatedButton(
             style: ElevatedButton.styleFrom(shape: RoundedRectangleBorder()),
             onPressed: () {},
