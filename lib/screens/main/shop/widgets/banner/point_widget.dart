@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+//? this widget is used to make the progressPoints for banners
+
 class PointWidget extends StatelessWidget {
   const PointWidget({super.key, required this.selected});
 
@@ -8,6 +10,7 @@ class PointWidget extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return selected
+        //? the highlighted dot (it is a rectangle here)
         ? Container(
             width: 17,
             height: 5,
@@ -17,6 +20,7 @@ class PointWidget extends StatelessWidget {
               color: Color(0xFF53B175),
             ),
           )
+        //? the normal dot (not highlighted)
         : Container(
             width: 5,
             height: 5,

@@ -2,6 +2,10 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:grocery_app/consts.dart';
 
+//? counter button, used in cart screen and in grocery item screen
+
+//* the general min-max are consts, for further control we may add secondary
+//* min-max or make them parameters
 const minCount = 1;
 const maxCount = 200;
 
@@ -38,6 +42,7 @@ class _OrderCounterButtonState extends State<OrderCounterButton> {
   Widget build(BuildContext context) {
     return Row(
       children: [
+        //? minus button
         IconButton(
           onPressed: quantity > minCount
               ? () => updateQuantity(quantity - 1)
@@ -52,10 +57,12 @@ class _OrderCounterButtonState extends State<OrderCounterButton> {
           constraints: const BoxConstraints(minWidth: 24, minHeight: 24),
         ),
 
+        //? counter text field
         SizedBox(
           width: 42,
           height: 42,
           child: TextField(
+            //? we set rules on what is allowed in the TextField, stricter than validator
             inputFormatters: [
               FilteringTextInputFormatter.digitsOnly,
               LengthLimitingTextInputFormatter(3),
@@ -74,9 +81,8 @@ class _OrderCounterButtonState extends State<OrderCounterButton> {
                 return newValue;
               }),
             ],
-            controller: controller,
+            //? decorations
             textAlign: TextAlign.center,
-            keyboardType: TextInputType.number,
             decoration: InputDecoration(
               contentPadding: EdgeInsets.zero,
               border: OutlineInputBorder(
@@ -88,10 +94,15 @@ class _OrderCounterButtonState extends State<OrderCounterButton> {
                 borderSide: BorderSide(color: Colors.grey.shade300),
               ),
             ),
+            //? number keyboard
+            keyboardType: TextInputType.number,
+            controller: controller,
+            //TODO: see if this is needed..
             onChanged: (_) => setState(() {}),
           ),
         ),
 
+        //? plus button
         IconButton(
           onPressed: quantity < maxCount
               ? () => updateQuantity(quantity + 1)

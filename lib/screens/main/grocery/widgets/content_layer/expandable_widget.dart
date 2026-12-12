@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/widgets/common/my_divider.dart';
 
+//? expandable sections that have lots of infos in them, think descriptions...
+//? used in grocery item screen
+
 class ExpandableSection extends StatefulWidget {
   const ExpandableSection({
     super.key,
@@ -27,14 +30,17 @@ class _ExpandableSectionState extends State<ExpandableSection> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
+        //? section's header
         InkWell(
           onTap: () {
+            // toggle the expandable's state
             setState(() => isExpanded = !isExpanded);
           },
           child: Padding(
             padding: const EdgeInsets.symmetric(vertical: 14),
             child: Row(
               children: [
+                //? section name
                 Text(
                   widget.title,
                   style: const TextStyle(
@@ -47,10 +53,12 @@ class _ExpandableSectionState extends State<ExpandableSection> {
 
                 const Spacer(),
 
+                //? trailing widget (placed before arrow)
                 if (widget.trailing != null) widget.trailing!,
 
                 const SizedBox(width: 10),
 
+                //? arrow icon
                 Icon(
                   isExpanded ? Icons.keyboard_arrow_down : Icons.chevron_right,
                   size: 28,
@@ -60,6 +68,7 @@ class _ExpandableSectionState extends State<ExpandableSection> {
           ),
         ),
 
+        //? show the content if expanded
         if (isExpanded)
           Padding(
             padding: const EdgeInsets.only(bottom: 14),

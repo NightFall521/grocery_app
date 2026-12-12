@@ -1,16 +1,18 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_rating_bar/flutter_rating_bar.dart';
 import 'package:grocery_app/data/grocery.dart';
-import 'package:grocery_app/screens/main/grocery/widgets/upper_layer/expandable_widget.dart';
-import 'package:grocery_app/screens/main/grocery/widgets/upper_layer/order_counter_button.dart';
-import 'package:grocery_app/screens/main/grocery/widgets/upper_layer/top_container_content.dart';
+import 'package:grocery_app/screens/main/grocery/widgets/content_layer/expandable_widget.dart';
+import 'package:grocery_app/screens/main/grocery/widgets/content_layer/top_container_content.dart';
 import 'package:grocery_app/widgets/common/main_button.dart';
 import 'package:grocery_app/widgets/common/my_divider.dart';
 import 'package:grocery_app/widgets/common/text/sub_title_text.dart';
 import 'package:grocery_app/widgets/common/text/title_text.dart';
+import 'package:grocery_app/widgets/components/grocery/order_counter_button.dart';
 
-class UpperLayer extends StatelessWidget {
-  const UpperLayer({super.key, required this.grocery});
+//? groceries content layer, has infos, image, rating...
+
+class ContentLayer extends StatelessWidget {
+  const ContentLayer({super.key, required this.grocery});
 
   final Grocery grocery;
 
@@ -21,7 +23,9 @@ class UpperLayer extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Spacer(flex: 8),
+          //? image section
           Expanded(flex: 319, child: TopContainerContent()),
+          //? infos section
           Expanded(
             flex: 402,
             child: Padding(
@@ -31,18 +35,21 @@ class UpperLayer extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     SizedBox(height: 20),
+                    //? grocery name
                     Row(
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
                         TitleText(text: grocery.title),
+                        //? like button
                         IconButton(
                           onPressed: () {},
                           icon: Icon(Icons.favorite_border),
                         ),
                       ],
                     ),
+                    //? quantity
                     SubTitleText(text: grocery.subtitle),
-
+                    //? price
                     Row(
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
@@ -57,6 +64,7 @@ class UpperLayer extends StatelessWidget {
                     SizedBox(height: 30),
                     MyDivider(),
 
+                    //? description
                     ExpandableSection(
                       title: "Product Detail",
                       child: Text(
@@ -70,6 +78,7 @@ class UpperLayer extends StatelessWidget {
                       ),
                     ),
 
+                    //? nutritions
                     ExpandableSection(
                       title: "Nutritions",
                       trailing: Container(
@@ -90,6 +99,7 @@ class UpperLayer extends StatelessWidget {
                       child: SizedBox(),
                     ),
 
+                    //? rating section
                     ExpandableSection(
                       title: "Review",
                       trailing: RatingBarIndicator(
@@ -108,6 +118,8 @@ class UpperLayer extends StatelessWidget {
               ),
             ),
           ),
+
+          //? action button
           Padding(
             padding: const EdgeInsets.only(left: 30, right: 25),
             child: MainButton(text: "Add To Basket", onPressed: () {}),

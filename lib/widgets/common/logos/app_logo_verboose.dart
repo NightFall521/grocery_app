@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 
+//? verboose logo white
+
 class AppLogoVerboose extends StatelessWidget {
   const AppLogoVerboose({super.key});
 

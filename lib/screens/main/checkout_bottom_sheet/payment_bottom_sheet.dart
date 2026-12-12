@@ -1,9 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/screens/main/cart/widgets/order_failed_popup.dart';
-import 'package:grocery_app/screens/main/checkout_bottom_sheet/widgets/checkout_tile.dart';
+import 'package:grocery_app/screens/main/checkout_bottom_sheet/widgets/payment_tile.dart';
 import 'package:grocery_app/widgets/common/main_button.dart';
 import 'package:grocery_app/widgets/common/text/title_text.dart';
 
+//? effectuate payment bottom sheet
+
+//? infos about payment
 final items = [
   ("Delivery", "Select Method", () {}),
   ("Payment", Image.asset("assets/pay.png", width: 22), () {}),
@@ -11,8 +14,8 @@ final items = [
   ("Total Cost", "\$13.97", () {}),
 ];
 
-class CheckoutBottomSheet extends StatelessWidget {
-  const CheckoutBottomSheet({super.key});
+class PaymentBottomSheet extends StatelessWidget {
+  const PaymentBottomSheet({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -40,15 +43,17 @@ class CheckoutBottomSheet extends StatelessWidget {
             ],
           ),
 
+          //? (payment method, promo code...)
           ListView.builder(
             shrinkWrap: true,
             physics: const NeverScrollableScrollPhysics(),
             itemCount: items.length,
             itemBuilder: (context, index) {
-              return CheckoutTile(item: items[index]);
+              return PaymentTile(item: items[index]);
             },
           ),
 
+          //? terms and conditions phrase
           Padding(
             padding: const EdgeInsets.symmetric(vertical: 20),
             child: Text.rich(
@@ -66,6 +71,7 @@ class CheckoutBottomSheet extends StatelessWidget {
             ),
           ),
 
+          //? action button
           Padding(
             padding: const EdgeInsets.only(right: 15),
             child: MainButton(

@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/screens/signin/widgets/kyboard/key_button.dart';
 
+//? custom phone keyboard
+
+// [("0": "")] and [("⌫": "⌫"), ("#": "#")] are different to get different button styles
 const Map<String, String> phoneKeyboard = {
   "1": '',
   "2": 'ABC',

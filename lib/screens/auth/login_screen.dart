@@ -1,12 +1,15 @@
 import 'package:flutter/material.dart';
-import 'package:grocery_app/screens/login/login_screen.dart';
+import 'package:grocery_app/screens/auth/signup_screen.dart';
+import 'package:grocery_app/screens/main/main_screen.dart';
 import 'package:grocery_app/widgets/common/logos/app_logo_colored.dart';
 import 'package:grocery_app/widgets/common/main_button.dart';
 import 'package:grocery_app/widgets/common/text/sub_title_text.dart';
 import 'package:grocery_app/widgets/common/text/title_text.dart';
 
-class SignUpScreen extends StatelessWidget {
-  const SignUpScreen({super.key});
+//? login screen
+
+class LoginScreen extends StatelessWidget {
+  const LoginScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
@@ -17,46 +20,31 @@ class SignUpScreen extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
+              //? login header
               Center(child: AppLogoColored()),
-
               Spacer(flex: 100),
-
-              TitleText(text: "Sign Up"),
-
+              TitleText(text: "Login"),
               Spacer(flex: 10),
-
-              SubTitleText(text: "Enter your credentials to continue"),
-
+              SubTitleText(
+                text: "Enter your emails and password",
+                textAlign: TextAlign.center,
+              ),
               Spacer(flex: 40),
 
-              SubTitleText(text: "Username"),
-
-              TextField(
-                decoration: InputDecoration(
-                  hintText: "Username",
-                  contentPadding: EdgeInsets.only(bottom: 10),
-                ),
-                style: TextStyle(fontWeight: FontWeight.w500),
-              ),
-
-              Spacer(flex: 30),
-
+              //? email credential
               SubTitleText(text: "Email"),
-
               TextField(
                 keyboardType: TextInputType.emailAddress,
                 decoration: InputDecoration(
                   hintText: "Email",
                   contentPadding: EdgeInsets.only(top: 16),
-                  suffixIcon: Icon(Icons.check, color: Colors.green),
                 ),
                 style: TextStyle(fontWeight: FontWeight.w500),
               ),
-
               Spacer(flex: 30),
 
+              //? password credential
               SubTitleText(text: "Password"),
-
               TextField(
                 obscureText: true,
                 decoration: InputDecoration(
@@ -66,36 +54,47 @@ class SignUpScreen extends StatelessWidget {
                 ),
                 style: TextStyle(fontWeight: FontWeight.w500),
               ),
-
               Spacer(flex: 20),
 
-              SubTitleText(
-                text:
-                    "By continuing you agree to our Terms of Service\nand Privacy Policy.",
+              //? forgot password
+              Align(
+                alignment: AlignmentGeometry.centerRight,
+                child: InkWell(
+                  onTap: () {},
+                  child: SubTitleText(
+                    text: "Forgot Password?",
+                    color: Color(0xFF181725),
+                    fontSize: 14,
+                  ),
+                ),
               ),
-
               Spacer(flex: 30),
 
-              MainButton(text: "Sign Up", onPressed: () {}),
-
+              //? action button
+              MainButton(
+                text: "Login",
+                onPressed: () => Navigator.of(
+                  context,
+                ).push(MaterialPageRoute(builder: (context) => MainScreen())),
+              ),
               Spacer(flex: 20),
 
+              //? navigate to signup
               Center(
                 child: Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
-                    SubTitleText(text: "Already have an account?"),
+                    SubTitleText(text: "Don't have an account? "),
                     TextButton(
                       onPressed: () => Navigator.of(context).pushReplacement(
-                        MaterialPageRoute(builder: (context) => LoginScreen()),
+                        MaterialPageRoute(builder: (context) => SignUpScreen()),
                       ),
-                      child: Text("Login"),
+                      child: Text("Signup"),
                     ),
                   ],
                 ),
               ),
-
-              Spacer(flex: 100),
+              Spacer(flex: 150),
             ],
           ),
         ),

@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
-import 'package:grocery_app/screens/login/login_screen.dart';
+import 'package:grocery_app/screens/auth/login_screen.dart';
 import 'package:grocery_app/widgets/common/main_button.dart';
 import 'package:grocery_app/widgets/common/my_back_button.dart';
 import 'package:grocery_app/widgets/common/text/sub_title_text.dart';
 import 'package:grocery_app/widgets/common/text/title_text.dart';
+
+//? select location screen
 
 class SelectLocationScreen extends StatelessWidget {
   const SelectLocationScreen({super.key});
@@ -17,12 +19,14 @@ class SelectLocationScreen extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
+            //? header
             SizedBox(height: 44),
             MyBackButton(),
             Spacer(flex: 44),
             Center(child: SvgPicture.asset("assets/location.svg")),
             Spacer(flex: 40),
 
+            //? title
             Center(child: TitleText(text: "Select Your Location")),
             Spacer(flex: 15),
             Center(
@@ -34,8 +38,8 @@ class SelectLocationScreen extends StatelessWidget {
             ),
             Spacer(flex: 89),
 
+            //? select zone
             SubTitleText(text: "Your Zone"),
-
             DropdownButtonFormField<String>(
               initialValue: "Banasree",
               decoration: const InputDecoration(
@@ -53,8 +57,8 @@ class SelectLocationScreen extends StatelessWidget {
             ),
             Spacer(flex: 30),
 
+            //? select area
             SubTitleText(text: "Your Area"),
-
             DropdownButtonFormField<String>(
               decoration: const InputDecoration(
                 hintText: "Types of your area",
@@ -71,6 +75,7 @@ class SelectLocationScreen extends StatelessWidget {
             ),
             Spacer(flex: 40),
 
+            //? action button
             MainButton(
               text: "Submit",
               onPressed: () => Navigator.of(context).pushAndRemoveUntil(

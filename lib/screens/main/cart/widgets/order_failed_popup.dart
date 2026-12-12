@@ -3,6 +3,8 @@ import 'package:grocery_app/screens/main/cart/order_accepted_screen.dart';
 import 'package:grocery_app/widgets/common/main_button.dart';
 import 'package:grocery_app/widgets/common/text/title_text.dart';
 
+//? order failed popup
+
 class OrderFailedPopup extends StatelessWidget {
   const OrderFailedPopup({super.key});
 
@@ -19,6 +21,7 @@ class OrderFailedPopup extends StatelessWidget {
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
+              //? close button
               Align(
                 alignment: Alignment.centerLeft,
                 child: InkWell(
@@ -26,11 +29,13 @@ class OrderFailedPopup extends StatelessWidget {
                   child: const Icon(Icons.close),
                 ),
               ),
+              //? image
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 40),
                 child: Image.asset("assets/groceries.png"),
               ),
               Spacer(flex: 50),
+              //? informing the user
               TitleText(text: "Oops! Order Failed", fontSize: 28),
               TitleText(
                 text: "Something went terribly wrong.",
@@ -39,6 +44,7 @@ class OrderFailedPopup extends StatelessWidget {
                 color: const Color(0xFF7C7C7C),
               ),
               Spacer(flex: 60),
+              //? action buttons
               MainButton(text: "Please Try Again", onPressed: () {}),
               TextButton(
                 onPressed: () {

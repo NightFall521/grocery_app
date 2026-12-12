@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 
+//? white app logo
+
 class AppLogo extends StatelessWidget {
   const AppLogo({super.key});
 
