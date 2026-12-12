@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/consts.dart';
 
+//? primary action button style
+
 class MainButton extends StatelessWidget {
   const MainButton({super.key, required this.text, required this.onPressed});
 
