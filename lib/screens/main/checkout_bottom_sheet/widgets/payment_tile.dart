@@ -2,8 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:grocery_app/widgets/common/my_divider.dart';
 import 'package:grocery_app/widgets/common/text/title_text.dart';
 
-class CheckoutTile extends StatelessWidget {
-  const CheckoutTile({super.key, required this.item});
+//? info tile for payment bottom sheet
+class PaymentTile extends StatelessWidget {
+  const PaymentTile({super.key, required this.item});
 
   final (String, dynamic, VoidCallback) item;
 

@@ -6,6 +6,8 @@ import 'package:grocery_app/data/product_category.dart';
 
 const primaryColor = Color(0xFF53B175);
 
+//? mock data
+// groceries
 final groceries = [
   Grocery(
     title: "Organic Bananas",
@@ -94,6 +96,7 @@ final groceries = [
   ),
 ];
 
+// cart items
 final cartItems = [
   CartItem(
     title: "Organic Bananas",

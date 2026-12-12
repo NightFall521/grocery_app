@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:grocery_app/widgets/common/main_button.dart';
 import 'package:grocery_app/widgets/common/text/title_text.dart';
 
+//? order accepted screen
 class OrderAcceptedScreen extends StatelessWidget {
   const OrderAcceptedScreen({super.key});
 
@@ -15,8 +16,11 @@ class OrderAcceptedScreen extends StatelessWidget {
           child: Column(
             children: [
               Spacer(flex: 134),
+              //? checkmark image
               Image.asset("assets/checkmark.png", width: imageWidth),
               Spacer(flex: 66),
+
+              //? some talking
               SizedBox(
                 width: 278,
                 child: TitleText(
@@ -30,7 +34,7 @@ class OrderAcceptedScreen extends StatelessWidget {
                 width: 278,
                 child: TitleText(
                   text:
-                      "Your items has been placcd and is on it’s way to being processed",
+                      "Your items has been placed and is on its way to being processed",
                   fontSize: 16,
                   fontWeight: FontWeight.w500,
                   color: Color(0xFF7C7C7C),
@@ -39,6 +43,7 @@ class OrderAcceptedScreen extends StatelessWidget {
               ),
               Spacer(flex: 134),
 
+              //? action buttons
               MainButton(text: "Track Order", onPressed: () {}),
               TextButton(
                 onPressed: () => Navigator.pop(context),

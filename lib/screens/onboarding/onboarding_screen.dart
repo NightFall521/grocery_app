@@ -4,6 +4,8 @@ import 'package:grocery_app/screens/signin/signin_screen.dart';
 import 'package:grocery_app/widgets/common/logos/app_logo.dart';
 import 'package:grocery_app/widgets/common/main_button.dart';
 
+//? onboarding screen
+
 class OnboardingScreen extends StatelessWidget {
   const OnboardingScreen({super.key});
 
@@ -12,10 +14,13 @@ class OnboardingScreen extends StatelessWidget {
     return Scaffold(
       body: Stack(
         children: [
+          //? image
           Image.asset("assets/onboarding.png"),
           Column(
             children: [
+              // space for image
               Spacer(flex: 1),
+              //? onboarding page content
               Expanded(
                 flex: 1,
                 child: Center(
@@ -23,12 +28,15 @@ class OnboardingScreen extends StatelessWidget {
                     padding: const EdgeInsets.all(30.0),
                     child: Column(
                       children: [
+                        //? logo
                         Spacer(flex: 31),
                         AppLogo(),
                         Spacer(flex: 35),
+                        //? text
                         OnboardingTextSection(),
                         Spacer(flex: 40),
 
+                        //? action button
                         MainButton(
                           text: "Get Started",
                           onPressed: () =>

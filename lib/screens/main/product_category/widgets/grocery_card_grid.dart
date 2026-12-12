@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:grocery_app/data/grocery.dart';
 import 'package:grocery_app/widgets/components/grocery/grocery_card.dart';
 
+//? groceries card grid
+
 class GroceryCardGrid extends StatelessWidget {
   const GroceryCardGrid({super.key, required this.filteredGroceries});
 
@@ -19,6 +21,7 @@ class GroceryCardGrid extends StatelessWidget {
         ),
         itemCount: filteredGroceries.length,
         itemBuilder: (context, index) =>
+            //? element here
             GroceryCard(grocery: filteredGroceries[index]),
       ),
     );

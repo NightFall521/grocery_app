@@ -7,6 +7,7 @@ import 'package:grocery_app/widgets/common/my_back_button.dart';
 import 'package:grocery_app/widgets/common/text/sub_title_text.dart';
 import 'package:grocery_app/widgets/common/text/title_text.dart';
 
+//? phone number screen, used to enter phone number to receive confirmation code
 class PhoneNumberScreen extends StatelessWidget {
   const PhoneNumberScreen({super.key});
 
@@ -24,13 +25,16 @@ class PhoneNumberScreen extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
 
                 children: [
+                  //? header
                   SizedBox(height: 44),
                   MyBackButton(),
                   Spacer(flex: 66),
 
+                  //? title
                   TitleText(text: "Enter your mobile number"),
                   Spacer(flex: 26),
                   SubTitleText(text: "Mobile Number"),
+                  //? phone text field
                   Hero(
                     tag: "phone",
                     child: Material(
@@ -39,6 +43,8 @@ class PhoneNumberScreen extends StatelessWidget {
                     ),
                   ),
                   Spacer(flex: 222),
+
+                  //? go to confirmation code screen
                   Align(
                     alignment: AlignmentGeometry.centerRight,
                     child: ProceedButton(

@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+//? onboarding screen styled text
+
 class OnboardingTitleText extends StatelessWidget {
   const OnboardingTitleText({
     super.key,
