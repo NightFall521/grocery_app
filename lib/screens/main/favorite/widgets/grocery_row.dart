@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/data/grocery.dart';
-import 'package:grocery_app/screens/main/grocery/grocery_screen.dart';
+import 'package:grocery_app/screens/main/grocery/grocery_item_screen.dart';
 import 'package:grocery_app/widgets/common/my_divider.dart';
 import 'package:grocery_app/widgets/common/text/title_text.dart';
 
@@ -52,7 +52,9 @@ class GroceryRow extends StatelessWidget {
               ),
               IconButton(
                 onPressed: () => Navigator.of(context).push(
-                  MaterialPageRoute(builder: (context) => GroceryScreen()),
+                  MaterialPageRoute(
+                    builder: (context) => GroceryItemScreen(grocery: grocery),
+                  ),
                 ),
                 icon: Icon(Icons.arrow_forward_ios),
               ),

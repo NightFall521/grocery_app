@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/data/grocery.dart';
-import 'package:grocery_app/screens/main/grocery/grocery_screen.dart';
+import 'package:grocery_app/screens/main/grocery/grocery_item_screen.dart';
 import 'package:grocery_app/widgets/components/grocery/grocery_add_button.dart';
 
 class GroceryCard extends StatelessWidget {
@@ -11,9 +11,11 @@ class GroceryCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return InkWell(
-      onTap: () => Navigator.of(
-        context,
-      ).push(MaterialPageRoute(builder: (context) => GroceryScreen())),
+      onTap: () => Navigator.of(context).push(
+        MaterialPageRoute(
+          builder: (context) => GroceryItemScreen(grocery: grocery),
+        ),
+      ),
       borderRadius: BorderRadius.circular(16),
       child: Container(
         width: 174,

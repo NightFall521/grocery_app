@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
-import 'package:grocery_app/screens/main/grocery/widgets/bottom_layer/top_container.dart';
+import 'package:grocery_app/screens/main/grocery/widgets/background_layer/top_container.dart';
 
-class BottomLayer extends StatelessWidget {
-  const BottomLayer({super.key});
+//? background layer, visuals layer
+
+class BackgroundLayer extends StatelessWidget {
+  const BackgroundLayer({super.key});
 
   @override
   Widget build(BuildContext context) {

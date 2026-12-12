@@ -2,6 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:grocery_app/screens/main/profile/widgets/option_tile.dart';
 import 'package:grocery_app/screens/main/profile/widgets/profile_row.dart';
 
+//? profile screen, allows navigation to configs pages and viewing orders...
+
+//? all the navigation options
 const items = [
   ("Orders", Icons.shopping_bag_outlined, Placeholder()),
   ("My Details", Icons.note_outlined, Placeholder()),
@@ -22,7 +25,9 @@ class ProfileScreen extends StatelessWidget {
       body: SafeArea(
         child: Column(
           children: [
+            //? profile infos section
             ProfileRow(),
+            //? nav tiles
             Expanded(
               child: ListView.builder(
                 itemCount: items.length,

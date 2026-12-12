@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:grocery_app/data/cart_item.dart';
-import 'package:grocery_app/screens/main/grocery/widgets/upper_layer/order_counter_button.dart';
 import 'package:grocery_app/widgets/common/my_divider.dart';
 import 'package:grocery_app/widgets/common/text/title_text.dart';
+import 'package:grocery_app/widgets/components/grocery/order_counter_button.dart';
 
 class CartItemWidget extends StatelessWidget {
   const CartItemWidget({super.key, required this.cartItem});

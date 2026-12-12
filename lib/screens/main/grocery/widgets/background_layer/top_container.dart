@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+//? the background of the top section that has the image
+
 class TopContainer extends StatelessWidget {
   const TopContainer({super.key});
 
