@@ -26,6 +26,11 @@ class OnboardingTitleText extends StatelessWidget {
           color: color,
           fontSize: fontSize,
           fontWeight: FontWeight.w600,
+          height: 1.2,
+        ),
+        textHeightBehavior: TextHeightBehavior(
+          applyHeightToFirstAscent: false,
+          applyHeightToLastDescent: false,
         ),
       ),
     );

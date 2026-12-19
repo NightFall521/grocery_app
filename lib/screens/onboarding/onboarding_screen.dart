@@ -24,8 +24,16 @@ class OnboardingScreen extends StatelessWidget {
               Expanded(
                 flex: 1,
                 child: Center(
-                  child: Padding(
+                  child: Container(
                     padding: const EdgeInsets.all(30.0),
+                    decoration: BoxDecoration(
+                      backgroundBlendMode: BlendMode.overlay,
+                      gradient: LinearGradient(
+                        begin: AlignmentGeometry.topCenter,
+                        end: AlignmentGeometry.bottomCenter,
+                        colors: [Color(0x000E1727), Color(0xFF858585)],
+                      ),
+                    ),
                     child: Column(
                       children: [
                         //? logo
