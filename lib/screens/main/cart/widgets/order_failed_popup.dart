@@ -45,14 +45,19 @@ class OrderFailedPopup extends StatelessWidget {
               ),
               Spacer(flex: 60),
               //? action buttons
-              MainButton(text: "Please Try Again", onPressed: () {}),
-              TextButton(
+              MainButton(
+                text: "Please Try Again",
                 onPressed: () {
                   Navigator.of(context).pushReplacement(
                     MaterialPageRoute(
                       builder: (context) => OrderAcceptedScreen(),
                     ),
                   );
+                },
+              ),
+              TextButton(
+                onPressed: () {
+                  Navigator.pop(context);
                 },
                 child: TitleText(text: "Back to home", fontSize: 16),
               ),
