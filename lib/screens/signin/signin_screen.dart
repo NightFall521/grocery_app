@@ -32,9 +32,18 @@ class SigninScreen extends StatelessWidget {
                 children: [
                   //? title
                   const Spacer(flex: 50),
-                  TitleText(
-                    text: "Get your groceries with nectar",
-                    textAlign: TextAlign.left,
+                  Row(
+                    children: [
+                      Expanded(
+                        flex: 3,
+                        child: TitleText(
+                          text: "Get your groceries with nectar",
+                          textAlign: TextAlign.left,
+                        ),
+                      ),
+
+                      Spacer(flex: 1),
+                    ],
                   ),
                   const Spacer(flex: 30),
 
