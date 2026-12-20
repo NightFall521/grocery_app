@@ -26,7 +26,7 @@ class KeyboardWidget extends StatelessWidget {
   Widget build(BuildContext context) {
     return Container(
       padding: EdgeInsets.all(4),
-      color: Colors.grey[400],
+      color: Colors.grey[900]!.withOpacity(0.1),
       child: GridView(
         padding: EdgeInsets.zero,
         shrinkWrap: true,
