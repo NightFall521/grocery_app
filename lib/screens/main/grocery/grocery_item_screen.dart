@@ -15,9 +15,9 @@ class GroceryItemScreen extends StatelessWidget {
     return Scaffold(
       body: Stack(
         children: [
-          //? image part
+          //? the image's background layer
           BackgroundLayer(),
-          //? infos part section
+          //? image and infos layer
           ContentLayer(grocery: grocery),
         ],
       ),

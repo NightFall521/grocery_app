@@ -24,7 +24,10 @@ class ContentLayer extends StatelessWidget {
         children: [
           Spacer(flex: 8),
           //? image section
-          Expanded(flex: 319, child: TopContainerContent()),
+          Expanded(
+            flex: 319,
+            child: TopContainerContent(path: grocery.pictureURI),
+          ),
           //? infos section
           Expanded(
             flex: 402,

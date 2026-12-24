@@ -25,7 +25,7 @@ class ProductCategoryScreen extends StatelessWidget {
           child: Column(
             children: [
               //? the screen header section
-              UpperRow(),
+              UpperRow(category: category),
               SizedBox(height: 16),
               //? groceries
               GroceryCardGrid(filteredGroceries: filteredGroceries),

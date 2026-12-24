@@ -5,7 +5,9 @@ import 'package:grocery_app/widgets/common/my_back_button.dart';
 //? top container that has the image
 
 class TopContainerContent extends StatelessWidget {
-  const TopContainerContent({super.key});
+  const TopContainerContent({super.key, required this.path});
+
+  final String path;
 
   @override
   Widget build(BuildContext context) {
@@ -24,10 +26,17 @@ class TopContainerContent extends StatelessWidget {
             ],
           ),
         ),
-        Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 42),
-          child: Image.asset("assets/groceries/apple.png"),
+        Spacer(flex: 15),
+
+        Expanded(
+          flex: 100,
+          child: Container(
+            height: 200,
+            margin: const EdgeInsets.symmetric(horizontal: 30),
+            child: Image.asset(path, fit: BoxFit.cover),
+          ),
         ),
+        Spacer(flex: 35),
       ],
     );
   }
